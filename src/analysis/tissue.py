@@ -73,5 +73,5 @@ METHOD_NAMES = {"kmeans": "K-means", "fast": "FSL FAST", "atropos": "ANTs Atropo
 # numbers and the 3D surface (python workflow.py --segmentation). FAST by
 # default: the user chose it on 2026-11-04 over K-means, the original method,
 # because K-means has no spatial or intensity model and moves the grey/white
-# border (see README, "Why FSL FAST is the default").
+# border (see docs/results.md, "Why FSL FAST is the default").
 DEFAULT_PRIMARY_METHOD = "fast"
